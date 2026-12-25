@@ -8,11 +8,18 @@ Models
 Windows app
   Python (PSF licence), Qt for Python / PySide6 (LGPL 3.0, https://doc.qt.io/qtforpython), ONNX Runtime (MIT),
   NumPy (BSD), Pillow (MIT-CMU), pypdf (BSD), ImageHash (BSD), Send2Trash (BSD), PyWinRT (MIT)
-  ffmpeg is not included. If it is installed on the PC, VaultClean uses it to open videos and sound.
+  FFmpeg 9.0.3 (LGPL 2.1 or later) with dav1d 1.5.5 (BSD 2-Clause), which open videos and sound. They are separate
+  files in the "tools" folder, built from the unchanged sources without network support. The sources and the build
+  script (build_ffmpeg.sh) are next to this program at https://github.com/riothunder00/VaultClean-PC/releases
+  and at https://ffmpeg.org and https://code.videolan.org/videolan/dav1d
+  7-Zip 26.06 (7z.exe and 7z.dll, unchanged), Copyright (C) Igor Pavlov, LGPL 2.1 or later, with parts under BSD
+  licences and the unRAR licence restriction: the unRAR code may not be used to make a program that creates RAR
+  archives. Full text in tools/7-Zip-License.txt. Source: https://www.7-zip.org
 
 Android app
   AndroidX and Jetpack Compose (Apache License 2.0), Kotlin (Apache License 2.0), ONNX Runtime (MIT),
-  Apache Commons Compress (Apache License 2.0), XZ for Java (0BSD), zstd-jni (BSD)
+  Apache Commons Compress (Apache License 2.0), XZ for Java (0BSD), zstd-jni (BSD),
+  libarchive-android (Apache License 2.0) with libarchive (BSD 2-Clause), https://github.com/zhanghai/libarchive-android
 
 MIT licence (CLIP and Whisper: Copyright (c) OpenAI. ONNX Runtime: Copyright (c) Microsoft Corporation)
   Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated

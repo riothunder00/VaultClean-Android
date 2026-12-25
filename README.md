@@ -10,11 +10,11 @@ For Android 8 and newer. For computers, see [VaultClean for Windows](https://git
 
 ## What it does
 
-- **Documents:** reads PDF (scanned pages too), Word, Excel, PowerPoint, OpenDocument, e-book and text files.
+- **Documents:** reads PDF (scanned pages too), Word, Excel and PowerPoint (also the old `.doc`, `.xls` and `.ppt`), OpenDocument, e-book and text files.
 - **Pictures:** says what is in them and reads English and Hindi text.
 - **Videos:** looks at moments across the video, reads text in them and writes down what is said.
 - **Sound:** tells speech from music and silence, and writes down speech.
-- **Archives:** looks inside `.zip`, `.7z` and `.tar` files without unpacking them.
+- **Archives:** looks inside `.zip`, `.7z`, `.rar` and `.tar` files without unpacking them.
 - **Cleaning:** finds exact copies, look-alike pictures, temp files, empty folders and old installers.
 - **Typed commands:** `create folder Bills in Downloads`, `read contract.pdf`, `watch birthday.mp4`, `move all pdfs from Downloads to Documents`, `undo`.
 
@@ -31,7 +31,7 @@ VaultClean asks before it does anything, unless you turn on auto-approval. Remov
 
 - Tested in simulated phones with Android 11 and Android 16. It has not been tested on a real phone yet, so try it on a few unimportant files first.
 - Descriptions, text and speech come from small models on the phone. They can be wrong, so what a picture or recording seems to show is never a reason by itself to mark a file "can go". Watching a video can take a minute or more on slower phones.
-- `.rar` files and old `.doc`, `.xls` and `.ppt` files cannot be read. In some `.7z` files, programs are only listed by name.
+- Files protected with a password cannot be read. The app says so and leaves them alone. The same goes for `.rar` archives split into parts, and for some older `.rar` files packed in "solid" mode.
 
 To check a download, compare it with `SHA256SUMS.txt` on the [release page](https://github.com/riothunder00/VaultClean-Android/releases/latest).
 
