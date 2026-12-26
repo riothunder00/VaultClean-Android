@@ -18,7 +18,7 @@ For Android 8 and newer. For computers, see [VaultClean for Windows](https://git
 - **Cleaning:** finds exact copies, look-alike pictures, temp files, empty folders and old installers.
 - **Typed commands:** `create folder Bills in Downloads`, `read contract.pdf`, `watch birthday.mp4`, `move all pdfs from Downloads to Documents`, `undo`.
 
-VaultClean asks before it does anything, unless you turn on auto-approval. Removed files wait in a vault, and moves, renames and removals can be undone. Deleting for good always needs you to type `DELETE`.
+VaultClean asks before it does anything, unless you turn on auto-approval. Removed files wait in a vault, and moves, renames and removals can be undone. Deleting for good, one file or the whole vault, always needs you to type `DELETE`.
 
 ## Install
 
@@ -29,7 +29,8 @@ VaultClean asks before it does anything, unless you turn on auto-approval. Remov
 
 ## Good to know
 
-- Tested in simulated phones with Android 11 and Android 16. It has not been tested on a real phone yet, so try it on a few unimportant files first.
+- Tested in simulated phones with Android 11 and Android 16, and installed on one real phone so far. Try it on a few unimportant files first.
+- Android closes the private files of other apps (`Android/data` and `Android/obb`) to every app, so VaultClean cannot show or clean them.
 - Descriptions, text and speech come from small models on the phone. They can be wrong, so what a picture or recording seems to show is never a reason by itself to mark a file "can go". Watching a video can take a minute or more on slower phones.
 - Files protected with a password cannot be read. The app says so and leaves them alone. The same goes for `.rar` archives split into parts, and for some older `.rar` files packed in "solid" mode.
 
